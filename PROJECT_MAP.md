@@ -61,6 +61,6 @@ Token 状态受互斥锁保护，HTTP 请求在锁外执行；等待刷新时通
 
 ## 依赖与验证
 
-仅直接依赖 `core`，HTTP、JSON 和错误处理复用其基础能力，Ed25519 使用标准库。无需修改 `core`、`server`、`app` 或 `weclawbot`。
+仅直接依赖 `core`，HTTP、JSON 和错误处理复用其基础能力，Ed25519 使用标准库。无需修改 `core`、`server` 或 `app`。
 
 `make lint` 整理依赖并运行 golangci-lint；`go build ./...` 仅编译；`make test` 执行测试，需要明确授权，真实测试默认跳过。真实鉴权和发送测试的入口、参数及副作用见 [README](README.md#真实接口测试)。持续集成沿用相邻 SDK 的依赖检查、静态检查、测试和 Tag Release 流程。
